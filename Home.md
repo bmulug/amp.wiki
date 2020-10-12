@@ -19,3 +19,8 @@ Modifications
 git add .
 git commit -m “changes for v2”
 git push origin master
+
+
+
+Design patterns
+* https://medium.com/better-programming/modern-day-architecture-design-patterns-for-software-professionals-9056ee1ed977
